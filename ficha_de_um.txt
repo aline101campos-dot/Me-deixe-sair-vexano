@@ -1,7 +1,7 @@
 FICHA DE UM — cópia arquivada
 Nome: Um
 Classe: Preso
-Vida: 0/24
+Vida: 0/7
 Fogo: 7/7
 
 Inventário selado:
